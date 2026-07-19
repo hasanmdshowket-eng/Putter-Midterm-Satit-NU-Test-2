@@ -1,0 +1,1330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SATIT-NU English Programme - Putter Midterm Prep Paper 2</title>
+    <!-- Tailwind CSS for high fidelity responsive layout -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts for premium academic style -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@600;700;800&family=Lora:ital,wght@0,400;0,600;1,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <!-- FontAwesome for symbols/icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <style>
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background-color: #f8fafc;
+        }
+        /* Strict Times New Roman Academic Theme for Exam Sheet */
+        .academic-paper {
+            font-family: 'Lora', 'Times New Roman', Georgia, serif;
+        }
+        /* Custom scrollbar styling */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+        /* Smooth page transitions */
+        .tab-transition {
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+    </style>
+</head>
+<body class="text-slate-800 bg-slate-50 min-h-screen flex flex-col">
+
+    <!-- Top Accent Bar -->
+    <div class="h-2 bg-gradient-to-r from-red-800 via-amber-600 to-blue-900 w-full"></div>
+
+    <!-- MAIN APP WRAPPER -->
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6 w-full flex-grow flex flex-col" id="app">
+        
+        <!-- HEADER: SATIT-NU OFFICIAL BRANDING -->
+        <header class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8 mb-6 relative overflow-hidden">
+            <div class="absolute right-0 top-0 opacity-5 pointer-events-none transform translate-x-12 -translate-y-6">
+                <i class="fa-solid fa-graduation-cap text-[240px] text-red-800"></i>
+            </div>
+            
+            <div class="flex flex-col md:flex-row items-center justify-between gap-6 relative z-10">
+                <div class="flex items-center gap-5">
+                    <!-- Custom SVG Crest for Satit-NU School -->
+                    <div class="w-16 h-16 md:w-20 md:h-20 bg-gradient-to-br from-red-800 to-red-950 rounded-xl flex items-center justify-center text-white shadow-md border-2 border-amber-400">
+                        <svg viewBox="0 0 100 100" class="w-12 h-12 fill-current text-amber-300">
+                            <polygon points="50,10 90,30 90,70 50,90 10,70 10,30" stroke="currentColor" stroke-width="3" fill="none"/>
+                            <path d="M50,15 L50,85 M20,35 L80,35 M20,65 L80,65" stroke="currentColor" stroke-width="1" stroke-dasharray="2,2"/>
+                            <circle cx="50" cy="50" r="15" fill="none" stroke="currentColor" stroke-width="2"/>
+                            <text x="50" y="55" font-family="'Cinzel'" font-size="16" font-weight="bold" text-anchor="middle" fill="white">NU</text>
+                        </svg>
+                    </div>
+                    <div>
+                        <h1 class="text-xs md:text-sm font-semibold tracking-widest text-red-800 uppercase font-serif">Satit-NU School, Phitsanulok</h1>
+                        <h2 class="text-xl md:text-3xl font-extrabold text-slate-900 font-serif">English Programme | Grade 10 (Mathayom 4)</h2>
+                        <p class="text-xs md:text-sm text-slate-500 mt-1 flex items-center gap-2">
+                            <span class="inline-flex items-center px-2 py-0.5 rounded text-xs font-semibold bg-blue-100 text-blue-800">Putter Midterm Prep Paper 2</span>
+                            <span class="hidden md:inline">•</span>
+                            <span class="flex items-center gap-1"><i class="fa-solid fa-brain text-amber-500"></i> Cambridge PET-FCE Blended Practice (B1-B2 Level)</span>
+                        </p>
+                    </div>
+                </div>
+
+                <!-- Live Timer & Candidate Meta Card -->
+                <div class="flex flex-col sm:flex-row gap-4 w-full md:w-auto bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <div class="flex-1 min-w-[140px]">
+                        <span class="text-[10px] uppercase font-bold text-slate-400 tracking-wider">Candidate</span>
+                        <div class="font-bold text-slate-800 flex items-center gap-1.5">
+                            <i class="fa-solid fa-user text-red-800"></i> PUTTER
+                        </div>
+                        <span class="text-xs text-slate-500">Individual Midterm Goal</span>
+                    </div>
+                    <div class="h-px sm:h-10 w-full sm:w-px bg-slate-200"></div>
+                    <div class="flex-1 min-w-[140px]">
+                        <span class="text-[10px] uppercase font-bold text-slate-400 tracking-wider">Time Limit</span>
+                        <div class="font-bold text-slate-800 flex items-center gap-1.5">
+                            <i class="fa-regular fa-clock text-blue-800"></i> 45 Minutes
+                        </div>
+                        <div id="countdown" class="text-xs font-semibold text-blue-600">Click start to begin</div>
+                    </div>
+                    <div class="h-px sm:h-10 w-full sm:w-px bg-slate-200"></div>
+                    <div class="flex-1 min-w-[120px]">
+                        <span class="text-[10px] uppercase font-bold text-slate-400 tracking-wider">Total Marks</span>
+                        <div class="font-bold text-slate-800 text-lg">50 <span class="text-xs text-slate-400">Marks</span></div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Beautiful overview counters -->
+            <div class="grid grid-cols-2 md:grid-cols-6 gap-3 mt-6 pt-6 border-t border-slate-100 text-center">
+                <div class="bg-red-50/50 p-3 rounded-lg border border-red-100">
+                    <span class="block text-xs font-semibold text-red-800">Sec 1: Conversational</span>
+                    <span class="text-lg font-bold text-slate-800">8 Items</span>
+                </div>
+                <div class="bg-blue-50/50 p-3 rounded-lg border border-blue-100">
+                    <span class="block text-xs font-semibold text-blue-800">Sec 2: Grammar</span>
+                    <span class="text-lg font-bold text-slate-800">10 Items</span>
+                </div>
+                <div class="bg-amber-50/50 p-3 rounded-lg border border-amber-100">
+                    <span class="block text-xs font-semibold text-amber-800">Sec 3: Use of English</span>
+                    <span class="text-lg font-bold text-slate-800">8 Items</span>
+                </div>
+                <div class="bg-emerald-50/50 p-3 rounded-lg border border-emerald-100">
+                    <span class="block text-xs font-semibold text-emerald-800">Sec 4: Error ID</span>
+                    <span class="text-lg font-bold text-slate-800">6 Items</span>
+                </div>
+                <div class="bg-purple-50/50 p-3 rounded-lg border border-purple-100">
+                    <span class="block text-xs font-semibold text-purple-800">Sec 5: Cloze Test</span>
+                    <span class="text-lg font-bold text-slate-800">8 Items</span>
+                </div>
+                <div class="bg-pink-50/50 p-3 rounded-lg border border-pink-100">
+                    <span class="block text-xs font-semibold text-pink-800">Sec 6: Passage Reading</span>
+                    <span class="text-lg font-bold text-slate-800">10 Items</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- CORE EXAM SECTION WITH SIDEBAR ANSWER SHEET -->
+        <main class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start flex-grow">
+            
+            <!-- Left Side: Interactive Exam Sheet (8 cols on desktop) -->
+            <div class="lg:col-span-8 bg-white rounded-2xl shadow-sm border border-slate-200 overflow-hidden flex flex-col">
+                
+                <!-- Quick controls / Instructions header -->
+                <div class="bg-slate-900 text-slate-100 p-4 flex flex-col sm:flex-row justify-between items-center gap-4">
+                    <div class="flex items-center gap-3">
+                        <span class="w-2.5 h-2.5 rounded-full bg-emerald-400 animate-pulse"></span>
+                        <h3 class="font-serif italic text-slate-200">B1-B2 Blended Midterm Prep Paper</h3>
+                    </div>
+                    <div class="flex items-center gap-3 w-full sm:w-auto">
+                        <button onclick="simulateAttempt()" class="flex-1 sm:flex-none px-3.5 py-1.5 text-xs bg-amber-500 hover:bg-amber-600 text-slate-900 rounded font-bold shadow transition-all flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-wand-magic-sparkles"></i> Auto-Fill (Putter Attempt)
+                        </button>
+                        <button onclick="resetAnswers()" class="flex-1 sm:flex-none px-3.5 py-1.5 text-xs bg-slate-800 hover:bg-slate-700 text-white rounded border border-slate-700 font-semibold transition-all flex items-center justify-center gap-1.5">
+                            <i class="fa-solid fa-arrows-rotate"></i> Reset
+                        </button>
+                    </div>
+                </div>
+
+                <!-- Navigation Tabs for Sections -->
+                <div class="bg-slate-100 p-1 border-b border-slate-200 flex gap-1 overflow-x-auto whitespace-nowrap sticky top-0 z-20">
+                    <button onclick="switchTab(1)" id="tab-btn-1" class="tab-btn px-4 py-2.5 text-sm font-semibold rounded-lg text-slate-700 hover:text-slate-950 hover:bg-slate-200/50 transition-all flex items-center gap-2">
+                        <span class="w-5 h-5 rounded-full bg-red-800 text-white flex items-center justify-center text-xs">1</span> Conversational
+                    </button>
+                    <button onclick="switchTab(2)" id="tab-btn-2" class="tab-btn px-4 py-2.5 text-sm font-semibold rounded-lg text-slate-700 hover:text-slate-950 hover:bg-slate-200/50 transition-all flex items-center gap-2">
+                        <span class="w-5 h-5 rounded-full bg-blue-800 text-white flex items-center justify-center text-xs">2</span> Grammar
+                    </button>
+                    <button onclick="switchTab(3)" id="tab-btn-3" class="tab-btn px-4 py-2.5 text-sm font-semibold rounded-lg text-slate-700 hover:text-slate-950 hover:bg-slate-200/50 transition-all flex items-center gap-2">
+                        <span class="w-5 h-5 rounded-full bg-amber-800 text-white flex items-center justify-center text-xs">3</span> Use of English
+                    </button>
+                    <button onclick="switchTab(4)" id="tab-btn-4" class="tab-btn px-4 py-2.5 text-sm font-semibold rounded-lg text-slate-700 hover:text-slate-950 hover:bg-slate-200/50 transition-all flex items-center gap-2">
+                        <span class="w-5 h-5 rounded-full bg-emerald-800 text-white flex items-center justify-center text-xs">4</span> Error ID
+                    </button>
+                    <button onclick="switchTab(5)" id="tab-btn-5" class="tab-btn px-4 py-2.5 text-sm font-semibold rounded-lg text-slate-700 hover:text-slate-950 hover:bg-slate-200/50 transition-all flex items-center gap-2">
+                        <span class="w-5 h-5 rounded-full bg-purple-800 text-white flex items-center justify-center text-xs">5</span> Cloze Test
+                    </button>
+                    <button onclick="switchTab(6)" id="tab-btn-6" class="tab-btn px-4 py-2.5 text-sm font-semibold rounded-lg text-slate-700 hover:text-slate-950 hover:bg-slate-200/50 transition-all flex items-center gap-2">
+                        <span class="w-5 h-5 rounded-full bg-pink-800 text-white flex items-center justify-center text-xs">6</span> Passage Reading
+                    </button>
+                </div>
+
+                <!-- Academic Question Sheet (Stylized in Times style) -->
+                <div class="p-6 md:p-8 academic-paper flex-grow min-h-[500px]" id="exam-sheet-content">
+                    
+                    <!-- SECTION 1 -->
+                    <div id="section-view-1" class="tab-view hidden space-y-6">
+                        <div class="border-b-2 border-red-800 pb-3 mb-6">
+                            <h2 class="text-2xl font-bold text-red-900 font-serif">Section 1: Short Conversations</h2>
+                            <p class="text-sm italic text-slate-600 mt-1">Read each short exchange. Choose the best answer (A, B, C or D). (8 items)</p>
+                        </div>
+                        <div id="q-container-sec-1" class="space-y-8"></div>
+                    </div>
+
+                    <!-- SECTION 2 -->
+                    <div id="section-view-2" class="tab-view hidden space-y-6">
+                        <div class="border-b-2 border-blue-800 pb-3 mb-6">
+                            <h2 class="text-2xl font-bold text-blue-900 font-serif">Section 2: Grammar Proficiency</h2>
+                            <p class="text-sm italic text-slate-600 mt-1">Choose the correct grammar form to complete each sentence. (10 items)</p>
+                        </div>
+                        <div id="q-container-sec-2" class="space-y-8"></div>
+                    </div>
+
+                    <!-- SECTION 3 -->
+                    <div id="section-view-3" class="tab-view hidden space-y-6">
+                        <div class="border-b-2 border-amber-800 pb-3 mb-6">
+                            <h2 class="text-2xl font-bold text-amber-900 font-serif">Section 3: Use of English</h2>
+                            <p class="text-sm italic text-slate-600 mt-1">Read the passage. Choose the best word for each gap. (8 items)</p>
+                        </div>
+
+                        <!-- Linguistic smart art illustration -->
+                        <div class="bg-gradient-to-br from-amber-50 to-orange-50 border border-amber-200 rounded-xl p-5 mb-8">
+                            <h4 class="font-serif font-bold text-slate-800 mb-2 text-center text-sm uppercase tracking-wide">Smart Art Study Guide: Indo-European Language Evolution</h4>
+                            <div class="flex justify-center">
+                                <svg viewBox="0 0 500 200" class="max-w-md w-full h-auto">
+                                    <rect width="500" height="200" fill="none" />
+                                    <!-- Proto Language Root -->
+                                    <rect x="180" y="10" width="140" height="30" rx="6" fill="#78350f" class="shadow-sm" />
+                                    <text x="250" y="30" font-family="'Lora', serif" font-size="11" fill="white" font-weight="bold" text-anchor="middle">Proto-Indo-European</text>
+                                    
+                                    <!-- Branches -->
+                                    <path d="M250,40 L120,90 M250,40 L250,90 M250,40 L380,90" stroke="#b45309" stroke-width="2" fill="none" />
+                                    
+                                    <!-- Mid branches -->
+                                    <rect x="60" y="90" width="110" height="25" rx="6" fill="#d97706" />
+                                    <text x="115" y="106" font-family="'Lora', serif" font-size="11" fill="white" text-anchor="middle">Germanic Branch</text>
+
+                                    <rect x="200" y="90" width="100" height="25" rx="6" fill="#d97706" />
+                                    <text x="250" y="106" font-family="'Lora', serif" font-size="11" fill="white" text-anchor="middle">Italic Branch</text>
+
+                                    <rect x="320" y="90" width="120" height="25" rx="6" fill="#d97706" />
+                                    <text x="380" y="106" font-family="'Lora', serif" font-size="11" fill="white" text-anchor="middle">Indo-Aryan Branch</text>
+
+                                    <!-- Leaves -->
+                                    <path d="M115,115 L70,160 M115,115 L160,160 M380,115 L380,160" stroke="#f59e0b" stroke-width="1.5" stroke-dasharray="2,2" fill="none" />
+                                    
+                                    <rect x="25" y="160" width="80" height="25" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" />
+                                    <text x="65" y="176" font-family="'Lora', serif" font-size="10" fill="#78350f" text-anchor="middle" font-weight="bold">English</text>
+
+                                    <rect x="125" y="160" width="80" height="25" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" />
+                                    <text x="165" y="176" font-family="'Lora', serif" font-size="10" fill="#78350f" text-anchor="middle" font-weight="bold">German</text>
+
+                                    <rect x="340" y="160" width="80" height="25" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="1" />
+                                    <text x="380" y="176" font-family="'Lora', serif" font-size="10" fill="#78350f" text-anchor="middle" font-weight="bold">Hindi</text>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Reading Cloze -->
+                        <div class="bg-slate-50 p-6 rounded-xl border border-slate-200 leading-relaxed text-slate-800 shadow-inner mb-6 font-serif text-base">
+                            <span class="font-serif font-bold text-amber-900 block mb-3 border-b border-amber-200 pb-1">Passage: Language Evolution</span>
+                            Languages are like living things — they are <span class="inline-flex items-center justify-center w-8 h-6 bg-amber-100 border border-amber-300 rounded font-bold text-amber-900 mx-1">19</span> born, change, and sometimes disappear. 
+                            Linguists have <span class="inline-flex items-center justify-center w-8 h-6 bg-amber-100 border border-amber-300 rounded font-bold text-amber-900 mx-1">20</span> thousands of languages into families. 
+                            When two groups lose contact, their speech slowly becomes <span class="inline-flex items-center justify-center w-8 h-6 bg-amber-100 border border-amber-300 rounded font-bold text-amber-900 mx-1">21</span> to understand. 
+                            English, German and Hindi all <span class="inline-flex items-center justify-center w-8 h-6 bg-amber-100 border border-amber-300 rounded font-bold text-amber-900 mx-1">22</span> to the same family. 
+                            A protolanguage is the ancestor from which later languages are <span class="inline-flex items-center justify-center w-8 h-6 bg-amber-100 border border-amber-300 rounded font-bold text-amber-900 mx-1">23</span>. 
+                            Sadly, when the last speaker dies, a language <span class="inline-flex items-center justify-center w-8 h-6 bg-amber-100 border border-amber-300 rounded font-bold text-amber-900 mx-1">24</span> extinct. 
+                            Some young people are now working hard <span class="inline-flex items-center justify-center w-8 h-6 bg-amber-100 border border-amber-300 rounded font-bold text-amber-900 mx-1">25</span> their grandparents' language. 
+                            Without effort, half of the world's 7,000 languages may <span class="inline-flex items-center justify-center w-8 h-6 bg-amber-100 border border-amber-300 rounded font-bold text-amber-900 mx-1">26</span> by 2100.
+                        </div>
+
+                        <div id="q-container-sec-3" class="space-y-8"></div>
+                    </div>
+
+                    <!-- SECTION 4 -->
+                    <div id="section-view-4" class="tab-view hidden space-y-6">
+                        <div class="border-b-2 border-emerald-800 pb-3 mb-6">
+                            <h2 class="text-2xl font-bold text-emerald-900 font-serif">Section 4: Error Identification</h2>
+                            <p class="text-sm italic text-slate-600 mt-1">One underlined part (A, B, C or D) is incorrect. Choose the error. (6 items)</p>
+                        </div>
+                        <div id="q-container-sec-4" class="space-y-8"></div>
+                    </div>
+
+                    <!-- SECTION 5 -->
+                    <div id="section-view-5" class="tab-view hidden space-y-6">
+                        <div class="border-b-2 border-purple-800 pb-3 mb-6">
+                            <h2 class="text-2xl font-bold text-purple-900 font-serif">Section 5: Cloze Test (TED-Ed)</h2>
+                            <p class="text-sm italic text-slate-600 mt-1">Read the passage. Choose the best word for each numbered gap. (8 items)</p>
+                        </div>
+
+                        <!-- Wave vs. Ocean Illustration -->
+                        <div class="bg-purple-50/50 border border-purple-200 rounded-xl p-5 mb-8">
+                            <h4 class="font-serif font-bold text-purple-950 mb-2 text-center text-sm uppercase tracking-wide">Smart Art Concept: Wave & the Infinite Ocean Analogy</h4>
+                            <div class="flex justify-center">
+                                <svg viewBox="0 0 500 150" class="max-w-md w-full h-auto">
+                                    <defs>
+                                        <linearGradient id="oceanGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+                                            <stop offset="0%" stop-color="#a855f7" stop-opacity="0.2"/>
+                                            <stop offset="100%" stop-color="#3b82f6" stop-opacity="0.8"/>
+                                        </linearGradient>
+                                    </defs>
+                                    <rect width="500" height="150" fill="none" />
+                                    <!-- Ocean Bed -->
+                                    <path d="M0,80 Q75,40 150,80 T300,80 T450,80 Q475,80 500,100 L500,150 L0,150 Z" fill="url(#oceanGrad)" />
+                                    <!-- Wave Lines -->
+                                    <path d="M0,80 Q75,40 150,80 T300,80 T450,80" fill="none" stroke="#6b21a8" stroke-width="3" />
+                                    <!-- Floating Brain Wave Crest -->
+                                    <circle cx="225" cy="65" r="15" fill="#f3e8ff" stroke="#a855f7" stroke-width="2" />
+                                    <text x="225" y="69" font-family="FontAwesome" font-size="11" fill="#7e22ce" text-anchor="middle">&#xf0eb;</text> <!-- Bulb icon -->
+                                    
+                                    <text x="140" y="35" font-family="'Lora', serif" font-size="11" fill="#4c1d95" font-weight="bold">Self / "I" Wave</text>
+                                    <path d="M140,40 L210,60" stroke="#7e22ce" stroke-width="1" marker-end="url(#arrow)" />
+                                    
+                                    <text x="310" y="115" font-family="'Lora', serif" font-size="12" fill="#1e3a8a" font-weight="bold">Unified Universal Ocean</text>
+                                    <text x="250" y="140" font-family="'Lora', serif" font-size="10" fill="#475569" text-anchor="middle" class="italic">"We are not separate, but part of a larger whole."</text>
+                                </svg>
+                            </div>
+                        </div>
+
+                        <!-- Reading Cloze -->
+                        <div class="bg-slate-50 p-6 rounded-xl border border-slate-200 leading-relaxed text-slate-800 shadow-inner mb-6 font-serif text-base">
+                            <span class="font-serif font-bold text-purple-900 block mb-3 border-b border-purple-200 pb-1">Passage: You Are Not What You Think (TED-Ed Talk 1)</span>
+                            What is the "self"? Your brain is constantly <span class="inline-flex items-center justify-center w-8 h-6 bg-purple-100 border border-purple-300 rounded font-bold text-purple-900 mx-1">33</span> the next moment before it happens.
+                            This means the "I" you feel inside may simply be a story the brain <span class="inline-flex items-center justify-center w-8 h-6 bg-purple-100 border border-purple-300 rounded font-bold text-purple-900 mx-1">34</span> itself.
+                            Imagine a wave in the ocean. It looks <span class="inline-flex items-center justify-center w-8 h-6 bg-purple-100 border border-purple-300 rounded font-bold text-purple-900 mx-1">35</span>, but it is really part of the same water.
+                            In the same way, each of us may be part of a larger <span class="inline-flex items-center justify-center w-8 h-6 bg-purple-100 border border-purple-300 rounded font-bold text-purple-900 mx-1">36</span>.
+                            Energy, the talk explains, cannot be <span class="inline-flex items-center justify-center w-8 h-6 bg-purple-100 border border-purple-300 rounded font-bold text-purple-900 mx-1">37</span> — it only changes form.
+                            This idea is <span class="inline-flex items-center justify-center w-8 h-6 bg-purple-100 border border-purple-300 rounded font-bold text-purple-900 mx-1">38</span> to test, but it has fascinated thinkers for centuries.
+                            Whatever the truth, the talk invites us to <span class="inline-flex items-center justify-center w-8 h-6 bg-purple-100 border border-purple-300 rounded font-bold text-purple-900 mx-1">39</span> our assumptions about who we really are.
+                            In the end, understanding consciousness may be the greatest <span class="inline-flex items-center justify-center w-8 h-6 bg-purple-100 border border-purple-300 rounded font-bold text-purple-900 mx-1">40</span> of all.
+                        </div>
+
+                        <div id="q-container-sec-5" class="space-y-8"></div>
+                    </div>
+
+                    <!-- SECTION 6 -->
+                    <div id="section-view-6" class="tab-view hidden space-y-6">
+                        <div class="border-b-2 border-pink-800 pb-3 mb-6">
+                            <h2 class="text-2xl font-bold text-pink-900 font-serif">Section 6: Passage Reading</h2>
+                            <p class="text-sm italic text-slate-600 mt-1">Read the two passages. Answer the questions. (10 items)</p>
+                        </div>
+
+                        <!-- PASSAGE A -->
+                        <div class="bg-pink-50/30 p-6 rounded-xl border-l-4 border-pink-700 leading-relaxed text-slate-800 shadow-sm mb-8 font-serif text-base">
+                            <span class="font-serif font-bold text-pink-950 block mb-3 border-b border-pink-200 pb-1 text-lg">Passage A: Surviving a Flood (Lesson 4)</span>
+                            Last year, a terrible flood hit Mr. Smith's town. It had rained for five days without stopping. The river overflowed, and water covered the streets. Mr. Smith and his family were evacuated by boat.
+                            They were taken to a shelter that was set up in a school. When they returned home a week later, everything was damaged. Their furniture was destroyed, and the walls were covered in mud.
+                            Volunteers came to help them clean and repair the house. <span class="bg-amber-100 px-1 italic">"We were lucky,"</span> said Mr. Smith. <span class="bg-amber-100 px-1 italic">"We survived because we were warned early."</span>
+                        </div>
+
+                        <!-- PASSAGE B -->
+                        <div class="bg-indigo-50/30 p-6 rounded-xl border-l-4 border-indigo-700 leading-relaxed text-slate-800 shadow-sm mb-8 font-serif text-base">
+                            <span class="font-serif font-bold text-indigo-950 block mb-3 border-b border-indigo-200 pb-1 text-lg">Passage B: The Deadliest Disasters (Lesson 4 Data)</span>
+                            Natural disasters have shaped human history for thousands of years. The deadliest on record was the Yellow River Flood of 1931, which may have killed up to four million people in China.
+                            The Shaanxi Earthquake of 1556 killed around 830,000 people, while the 2004 Indian Ocean Tsunami, triggered by a magnitude-9.1 earthquake, took roughly 228,000 lives across twelve countries.
+                            When Mount Pinatubo erupted in 1991, scientists warned the government early, and more than 60,000 people were evacuated. Thanks to this warning, many lives were saved.
+                        </div>
+
+                        <!-- Comparative Data Table -->
+                        <div class="overflow-x-auto border border-slate-200 rounded-xl mb-8">
+                            <table class="w-full text-left font-serif text-sm">
+                                <thead class="bg-slate-900 text-slate-100">
+                                    <tr>
+                                        <th class="p-3">Disaster Event</th>
+                                        <th class="p-3">Region / Country</th>
+                                        <th class="p-3">Fatalities (Approx.)</th>
+                                        <th class="p-3">Key Mitigation / Voice Factor</th>
+                                    </tr>
+                                </thead>
+                                <tbody class="divide-y divide-slate-200 bg-white">
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="p-3 font-bold">Yellow River Flood (1931)</td>
+                                        <td class="p-3">China</td>
+                                        <td class="p-3 text-red-700 font-bold">4,000,000</td>
+                                        <td class="p-3 italic">Deadliest record in human history</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="p-3 font-bold">Shaanxi Earthquake (1556)</td>
+                                        <td class="p-3">China</td>
+                                        <td class="p-3">830,000</td>
+                                        <td class="p-3 italic">Extreme historic seismicity</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50">
+                                        <td class="p-3 font-bold">Indian Ocean Tsunami (2004)</td>
+                                        <td class="p-3">12 Countries</td>
+                                        <td class="p-3">228,000</td>
+                                        <td class="p-3 italic">Triggered by Mag-9.1 earthquake</td>
+                                    </tr>
+                                    <tr class="hover:bg-slate-50 bg-emerald-50/50">
+                                        <td class="p-3 font-bold text-emerald-950">Pinatubo Eruption (1991)</td>
+                                        <td class="p-3 text-emerald-950">Philippines</td>
+                                        <td class="p-3 text-emerald-700 font-bold">60,000+ Evacuated</td>
+                                        <td class="p-3 text-emerald-900 italic font-semibold">Saved by early scientist warnings</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                        </div>
+
+                        <div id="q-container-sec-6" class="space-y-8"></div>
+                    </div>
+
+                </div>
+
+                <!-- Footer control within paper -->
+                <div class="bg-slate-50 p-6 border-t border-slate-200 flex flex-col sm:flex-row justify-between items-center gap-4">
+                    <div class="text-xs text-slate-500 font-medium">
+                        Ensure all questions are answered on the Answer Sheet.
+                    </div>
+                    <div class="flex gap-2">
+                        <button id="prev-tab-btn" onclick="prevTab()" class="px-4 py-2 border border-slate-300 rounded-lg hover:bg-slate-100 font-semibold text-sm text-slate-700 transition">
+                            <i class="fa-solid fa-arrow-left mr-1"></i> Back
+                        </button>
+                        <button id="next-tab-btn" onclick="nextTab()" class="px-5 py-2 bg-slate-800 hover:bg-slate-900 text-white rounded-lg font-bold text-sm shadow transition">
+                            Continue <i class="fa-solid fa-arrow-right ml-1"></i>
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+
+            <!-- Right Side: Interactive Bubble Answer Sheet Sidebar (4 cols on desktop) -->
+            <aside class="lg:col-span-4 space-y-6">
+                
+                <!-- Dynamic Progress Panel -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5">
+                    <h3 class="text-sm font-bold uppercase text-slate-400 tracking-wider mb-3">Live Progress Monitor</h3>
+                    <div class="flex items-center justify-between mb-2">
+                        <span class="text-sm font-semibold text-slate-700">Questions Answered:</span>
+                        <span id="answered-badge" class="font-bold text-slate-900">0 / 50</span>
+                    </div>
+                    <div class="w-full bg-slate-100 h-2 rounded-full overflow-hidden mb-4">
+                        <div id="progressBar" class="bg-emerald-500 h-full w-0 transition-all duration-300"></div>
+                    </div>
+                    
+                    <button onclick="submitExam()" class="w-full py-4 bg-gradient-to-r from-red-800 to-red-950 text-white rounded-xl font-bold tracking-wide shadow-md hover:from-red-900 hover:to-red-950 transition-all flex items-center justify-center gap-2 text-base">
+                        <i class="fa-solid fa-cloud-arrow-up"></i> SUBMIT & VIEW GRADING REPORT
+                    </button>
+                </div>
+
+                <!-- Answer Bubble Grid -->
+                <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-5 sticky top-6">
+                    <div class="flex items-center justify-between border-b border-slate-100 pb-3 mb-4">
+                        <div class="flex items-center gap-2">
+                            <i class="fa-solid fa-pen-clip text-red-800 text-lg"></i>
+                            <h3 class="font-serif font-bold text-slate-950 text-lg">Official Answer Sheet</h3>
+                        </div>
+                        <span class="text-xs bg-slate-100 text-slate-600 px-2 py-1 rounded font-medium">OMR Simulation</span>
+                    </div>
+
+                    <!-- Filter buttons to jump quickly to parts of Answer sheet -->
+                    <div class="grid grid-cols-6 gap-1 mb-4">
+                        <button onclick="switchTab(1)" class="py-1 text-[10px] font-bold rounded text-center bg-red-100 text-red-900 hover:bg-red-200">S1</button>
+                        <button onclick="switchTab(2)" class="py-1 text-[10px] font-bold rounded text-center bg-blue-100 text-blue-900 hover:bg-blue-200">S2</button>
+                        <button onclick="switchTab(3)" class="py-1 text-[10px] font-bold rounded text-center bg-amber-100 text-amber-900 hover:bg-amber-200">S3</button>
+                        <button onclick="switchTab(4)" class="py-1 text-[10px] font-bold rounded text-center bg-emerald-100 text-emerald-900 hover:bg-emerald-200">S4</button>
+                        <button onclick="switchTab(5)" class="py-1 text-[10px] font-bold rounded text-center bg-purple-100 text-purple-900 hover:bg-purple-200">S5</button>
+                        <button onclick="switchTab(6)" class="py-1 text-[10px] font-bold rounded text-center bg-pink-100 text-pink-900 hover:bg-pink-200">S6</button>
+                    </div>
+
+                    <!-- Scrollable Bubble Container -->
+                    <div class="max-h-[420px] overflow-y-auto pr-1 space-y-3" id="bubble-sheet-container">
+                        <!-- Content dynamically populated by JS -->
+                    </div>
+                </div>
+
+            </aside>
+
+        </main>
+
+        <!-- REPORT MODAL / GRADING VIEW (Displays once scored) -->
+        <div id="grading-modal" class="hidden mt-8 bg-white rounded-2xl shadow-xl border border-red-200 overflow-hidden tab-transition">
+            
+            <!-- Dashboard Ribbon Header -->
+            <div class="bg-gradient-to-r from-red-800 via-red-950 to-slate-950 text-white p-6 md:p-8 flex flex-col md:flex-row justify-between items-center gap-6">
+                <div>
+                    <h3 class="text-xs uppercase tracking-widest text-amber-400 font-bold">Academic Assessment Evaluation</h3>
+                    <h2 class="text-3xl font-serif font-bold mt-1">Putter's Automated Midterm Grading Report</h2>
+                    <p class="text-xs text-slate-300 mt-2">Satit-NU School English Programme • Realtime Diagnostic Analytics</p>
+                </div>
+                <div class="text-center md:text-right">
+                    <div class="inline-block bg-white/10 px-6 py-3 rounded-xl backdrop-blur-sm border border-white/20">
+                        <span class="block text-xs text-slate-300 font-medium">Composite Score</span>
+                        <div class="text-3xl md:text-5xl font-black text-amber-400"><span id="user-score">0</span><span class="text-xl md:text-2xl text-slate-300"> / 50</span></div>
+                        <span id="score-percentage" class="text-xs font-bold text-emerald-400">0%</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Main Grading Insights and Dynamic Word Generation -->
+            <div class="p-6 md:p-8 space-y-8">
+                
+                <!-- Section Performance Summary Graphics -->
+                <div>
+                    <h4 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2"><i class="fa-solid fa-chart-line text-red-800"></i> Sectional Proficiency Analysis</h4>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4" id="section-breakdown-container">
+                        <!-- Populated by JS -->
+                    </div>
+                </div>
+
+                <!-- Strengths, Weaknesses, and Areas of Improvement Section -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 pt-4 border-t border-slate-100">
+                    <div class="bg-emerald-50 border border-emerald-100 p-5 rounded-xl flex flex-col h-full">
+                        <div class="flex items-center gap-2 text-emerald-900 font-bold mb-3">
+                            <i class="fa-solid fa-circle-check text-xl text-emerald-600"></i>
+                            <span class="font-serif">Primary Academic Strengths</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mb-3 italic">Identified from sections where score meets or exceeds 80% proficiency:</p>
+                        <ul id="strengths-list" class="space-y-2 text-sm text-slate-700 flex-grow">
+                            <!-- Populated by JS -->
+                        </ul>
+                    </div>
+
+                    <div class="bg-rose-50 border border-rose-100 p-5 rounded-xl flex flex-col h-full">
+                        <div class="flex items-center gap-2 text-rose-900 font-bold mb-3">
+                            <i class="fa-solid fa-triangle-exclamation text-xl text-rose-600"></i>
+                            <span class="font-serif">Developmental Weaknesses</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mb-3 italic">Areas requiring intensive attention (proficiency below 70%):</p>
+                        <ul id="weaknesses-list" class="space-y-2 text-sm text-slate-700 flex-grow">
+                            <!-- Populated by JS -->
+                        </ul>
+                    </div>
+
+                    <div class="bg-amber-50 border border-amber-100 p-5 rounded-xl flex flex-col h-full">
+                        <div class="flex items-center gap-2 text-amber-900 font-bold mb-3">
+                            <i class="fa-solid fa-graduation-cap text-xl text-amber-600"></i>
+                            <span class="font-serif">Targeted Improvement Areas</span>
+                        </div>
+                        <p class="text-xs text-slate-500 mb-3 italic">Strategic linguistic exercises recommended for midterm readiness:</p>
+                        <ul id="improvements-list" class="space-y-2 text-sm text-slate-700 flex-grow">
+                            <!-- Populated by JS -->
+                        </ul>
+                    </div>
+                </div>
+
+                <!-- DOWNLOADABLE WORD DOCUMENT SECTION -->
+                <div class="bg-slate-950 text-slate-100 p-6 rounded-2xl border border-slate-800 flex flex-col md:flex-row items-center justify-between gap-6">
+                    <div class="flex items-center gap-4">
+                        <div class="w-12 h-12 bg-blue-600 rounded-xl flex items-center justify-center text-white text-2xl shadow-md">
+                            <i class="fa-solid fa-file-word"></i>
+                        </div>
+                        <div>
+                            <h4 class="font-serif font-bold text-lg">Generate Official Grading Report (DOC)</h4>
+                            <p class="text-xs text-slate-400 max-w-lg">Click the button below to instantly export a formatted Microsoft Word-ready document complete with Putter's personalized section evaluations, diagnostic breakdown, and strategic study pathway.</p>
+                        </div>
+                    </div>
+                    <button onclick="downloadWordReport()" class="w-full md:w-auto px-6 py-3 bg-blue-600 hover:bg-blue-500 text-white font-bold rounded-lg shadow-lg flex items-center justify-center gap-2 transition duration-200">
+                        <i class="fa-solid fa-download"></i> Download Report (.doc)
+                    </button>
+                </div>
+
+                <!-- Answer Key and Explanations Accordion -->
+                <div class="pt-6 border-t border-slate-100">
+                    <h4 class="text-lg font-bold text-slate-900 mb-4 flex items-center gap-2"><i class="fa-solid fa-circle-info text-blue-800"></i> Detailed Answer Key & Academic Explanations</h4>
+                    <div class="max-h-[500px] overflow-y-auto border border-slate-200 rounded-xl divide-y divide-slate-200" id="explanation-list">
+                        <!-- Populated dynamically by JS -->
+                    </div>
+                </div>
+
+            </div>
+        </div>
+
+    </div>
+
+    <!-- MAIN EXAM SCRIPTS AND SIMULATION DATA -->
+    <script>
+
+        // Exact answer keys aligned correctly between question paper context, reference table, and semantic explanations.
+        const correctAnswers = {
+            1: "A", 2: "D", 3: "B", 4: "C", 5: "D", 6: "B", 7: "A", 8: "B",
+            9: "C", 10: "D", 11: "D", 12: "A", 13: "C", 14: "A", 15: "B", 16: "A", 17: "D", 18: "C",
+            19: "A", 20: "C", 21: "A", 22: "B", 23: "D", 24: "C", 25: "D", 26: "B",
+            27: "B", 28: "A", 29: "A", 30: "D", 31: "C", 32: "A",
+            33: "B", 34: "C", 35: "B", 36: "A", 37: "A", 38: "B", 39: "C", 40: "D",
+            41: "C", 42: "C", 43: "A", 44: "A", 45: "C", 46: "D", 47: "D", 48: "C", 49: "C", 50: "D"
+        };
+
+        // Complete database of 50 multi-choice question objects
+        const questionsDB = [
+            // SECTION 1
+            { id: 1, sec: 1, text: 'A: "I\'m thinking of joining the volunteer rescue team." <br> B: "That\'s a great idea — they really need more young helpers." <br><br> <strong>What does B think of A\'s plan?</strong>', choices: { A: "It is a good idea", B: "It is a bad idea", C: "It is too dangerous", D: "It is a waste of time" } },
+            { id: 2, sec: 1, text: 'A: "How often do earthquakes happen in Japan?" <br> B: "Quite often — small ones almost every week." <br><br> <strong>How often do small earthquakes happen in Japan?</strong>', choices: { A: "Never", B: "Rarely", C: "Once a year", D: "Almost every week" } },
+            { id: 3, sec: 1, text: 'A: "Could I borrow your dictionary, please?" <br> B: "Of course — here you go." <br><br> <strong>What does B do?</strong>', choices: { A: "Asks for money", B: "Lends the dictionary", C: "Refuses", D: "Sells the dictionary" } },
+            { id: 4, sec: 1, text: 'A: "Was anyone hurt in the flood?" <br> B: "Luckily, no — everyone was evacuated in time." <br><br> <strong>What can we learn?</strong>', choices: { A: "The flood was small", B: "Nobody was evacuated", C: "Nobody was hurt", D: "Many people were hurt" } },
+            { id: 5, sec: 1, text: 'A: "I find reading on paper easier than reading on a screen." <br> B: "So do I — research shows we remember more from books." <br><br> <strong>What is B\'s view?</strong>', choices: { A: "Screens are better", B: "Paper and screen are equal", C: "Reading is useless", D: "Paper books help memory" } },
+            { id: 6, sec: 1, text: 'A: "I\'m not sure whether AI is good for education." <br> B: "It depends — it helps if we use it wisely." <br><br> <strong>What does B mean?</strong>', choices: { A: "AI has no effect", B: "AI\'s effect depends on how it is used", C: "AI is always good", D: "AI is always bad" } },
+            { id: 7, sec: 1, text: 'A: "What will you do first when the warning sounds?" <br> B: "I\'ll gather my family, then head to the shelter." <br><br> <strong>What will B do first?</strong>', choices: { A: "Gather the family", B: "Go to the shelter", C: "Call for help", D: "Pack some food" } },
+            { id: 8, sec: 1, text: 'A: "The bridge was destroyed by the storm last night." <br> B: "I know — it\'ll be rebuilt next month." <br><br> <strong>What is happening to the bridge?</strong>', choices: { A: "It was never damaged", B: "It will be rebuilt", C: "It will be left broken", D: "It is being sold" } },
+            
+            // SECTION 2
+            { id: 9, sec: 2, text: 'She ______ her homework before she went to bed last night.', choices: { A: "finished", B: "was finishing", C: "had finished", D: "finishes" } },
+            { id: 10, sec: 2, text: 'If it ______ tomorrow, we will hold the picnic indoors.', choices: { A: "rain", B: "will rain", C: "rained", D: "rains" } },
+            { id: 11, sec: 2, text: 'The 2004 earthquake, ______ measured 9.1 on the Richter scale, was one of the strongest ever recorded.', choices: { A: "who", B: "where", C: "whose", D: "which" } },
+            { id: 12, sec: 2, text: 'The survivors ______ to the hospital already.', choices: { A: "have been taken", B: "has been taken", C: "was taken", D: "is taken" } },
+            { id: 13, sec: 2, text: 'Maths is one of ______ subjects at school.', choices: { A: "more difficult", B: "difficulter", C: "the most difficult", D: "difficult" } },
+            { id: 14, sec: 2, text: 'He asked me where I ______ from.', choices: { A: "came", B: "come", C: "coming", D: "to come" } },
+            { id: 15, sec: 2, text: 'I\'d rather you ______ so loudly in the library.', choices: { A: "not speak", B: "didn\'t speak", C: "speak", D: "don\'t speak" } },
+            { id: 16, sec: 2, text: 'Mind your head! The door ______ right now.', choices: { A: "is being repaired", B: "repairs", C: "repaired", D: "has repaired" } },
+            { id: 17, sec: 2, text: 'She is good ______ pictures.', choices: { A: "at draw", B: "in draw", C: "on drawing", D: "at drawing" } },
+            { id: 18, sec: 2, text: 'A new bridge ______ across the river next year.', choices: { A: "will built", B: "is built", C: "will be built", D: "will build" } },
+
+            // SECTION 3
+            { id: 19, sec: 3, text: 'Choose the best option for blank (19):', choices: { A: "born", B: "bear", C: "bore", D: "bearing" } },
+            { id: 20, sec: 3, text: 'Choose the best option for blank (20):', choices: { A: "grouping", B: "to group", C: "grouped", D: "group" } },
+            { id: 21, sec: 3, text: 'Choose the best option for blank (21):', choices: { A: "harder", B: "hard", C: "hardest", D: "hardly" } },
+            { id: 22, sec: 3, text: 'Choose the best option for blank (22):', choices: { A: "belonged", B: "belong", C: "belongs", D: "belonging" } },
+            { id: 23, sec: 3, text: 'Choose the best option for blank (23):', choices: { A: "derive", B: "deriving", C: "derives", D: "derived" } },
+            { id: 24, sec: 3, text: 'Choose the best option for blank (24):', choices: { A: "becoming", B: "became", C: "becomes", D: "become" } },
+            { id: 25, sec: 3, text: 'Choose the best option for blank (25):', choices: { A: "save", B: "saving", C: "saved", D: "to save" } },
+            { id: 26, sec: 3, text: 'Choose the best option for blank (26):', choices: { A: "to disappear", B: "disappear", C: "disappearing", D: "disappeared" } },
+
+            // SECTION 4
+            { id: 27, sec: 4, text: 'Find the INCORRECT underlined part: <br> She <u>is</u> (A) good at <u>draw</u> (B) <u>pictures</u> (C) of <u>animals</u> (D).', choices: { A: "is", B: "draw", C: "pictures", D: "animals" } },
+            { id: 28, sec: 4, text: 'Find the INCORRECT underlined part: <br> The houses <u>was</u> (A) <u>damaged</u> (B) <u>by</u> (C) the flood <u>last year</u> (D).', choices: { A: "was", B: "damaged", C: "by", D: "last year" } },
+            { id: 29, sec: 4, text: 'Find the INCORRECT underlined part: <br> This is the city <u>which</u> (A) the earthquake <u>happened</u> (B) <u>in 2010</u> (C) <u>safely</u> (D).', choices: { A: "which", B: "happened", C: "in 2010", D: "safely" } },
+            { id: 30, sec: 4, text: 'Find the INCORRECT underlined part: <br> Putter usually <u>wakes up</u> (A) at <u>6:15</u> (B), and he <u>is</u> (C) <u>hating</u> (D) it.', choices: { A: "wakes up", B: "6:15", C: "is", D: "hating" } },
+            { id: 31, sec: 4, text: 'Find the INCORRECT underlined part: <br> He <u>doesn\'t</u> (A) <u>enjoy</u> (B) <u>to wake up</u> (C) <u>early</u> (D).', choices: { A: "doesn't", B: "enjoy", C: "to wake up", D: "early" } },
+            { id: 32, sec: 4, text: 'Find the INCORRECT underlined part: <br> The victims <u>which</u> (A) <u>were rescued</u> (B) by <u>volunteers</u> (C) are now <u>safe</u> (D).', choices: { A: "which", B: "were rescued", C: "volunteers", D: "safe" } },
+
+            // SECTION 5
+            { id: 33, sec: 5, text: 'Choose the best word for gap (33):', choices: { A: "to predict", B: "predicting", C: "predict", D: "predicted" } },
+            { id: 34, sec: 5, text: 'Choose the best word for gap (34):', choices: { A: "told", B: "telling", C: "tells", D: "tell" } },
+            { id: 35, sec: 5, text: 'Choose the best word for gap (35):', choices: { A: "separating", B: "separate", C: "separately", D: "separation" } },
+            { id: 36, sec: 5, text: 'Choose the best word for gap (36):', choices: { A: "whole", B: "hole", C: "all", D: "every" } },
+            { id: 37, sec: 5, text: 'Choose the best word for gap (37):', choices: { A: "created", B: "create", C: "creates", D: "creating" } },
+            { id: 38, sec: 5, text: 'Choose the best word for gap (38):', choices: { A: "difficulties", B: "difficult", C: "difficulty", D: "difficultly" } },
+            { id: 39, sec: 5, text: 'Choose the best word for gap (39):', choices: { A: "to question", B: "questions", C: "question", D: "questioning" } },
+            { id: 40, sec: 5, text: 'Choose the best word for gap (40):', choices: { A: "mysteries", B: "mysterious", C: "mysteriously", D: "mystery" } },
+
+            // SECTION 6
+            { id: 41, sec: 6, text: 'In Passage A, why was Mr. Smith\'s family \'lucky\'?', choices: { A: "The flood was small", B: "They had insurance", C: "They were warned early", D: "Their house was not damaged" } },
+            { id: 42, sec: 6, text: 'How were Mr. Smith and his family rescued in Passage A?', choices: { A: "By truck", B: "On foot", C: "By boat", D: "By helicopter" } },
+            { id: 43, sec: 6, text: 'Where was the shelter in Passage A?', choices: { A: "In a school", B: "In a hospital", C: "In a temple", D: "In a hotel" } },
+            { id: 44, sec: 6, text: 'What happened to their house in Passage A?', choices: { A: "It was damaged and muddy", B: "It was untouched", C: "It was sold", D: "It was rebuilt at once" } },
+            { id: 45, sec: 6, text: 'What is the main lesson of Passage A?', choices: { A: "Volunteers are unnecessary", B: "Houses cannot be repaired", C: "Early warnings save lives", D: "Floods are harmless" } },
+            { id: 46, sec: 6, text: 'According to Passage B, which disaster killed the most people?', choices: { A: "Shaanxi Earthquake", B: "2004 Tsunami", C: "Pinatubo eruption", D: "Yellow River Flood" } },
+            { id: 47, sec: 6, text: 'How strong was the earthquake that triggered the 2004 tsunami (Passage B)?', choices: { A: "8.5", B: "7.2", C: "9.5", D: "9.1" } },
+            { id: 48, sec: 6, text: 'Why were many lives saved when Mount Pinatubo erupted (Passage B)?', choices: { A: "Nobody lived nearby", B: "It did not erupt", C: "Scientists warned the government early", D: "The eruption was small" } },
+            { id: 49, sec: 6, text: 'Which sentence uses the PASSIVE VOICE in Passage B?', choices: { A: '"The river overflowed."', B: '"It had rained for five days."', C: '"more than 60,000 people were evacuated."', D: '"Natural disasters have shaped human history."' } },
+            { id: 50, sec: 6, text: 'What is the main idea of Passage B?', choices: { A: "All disasters happen in China", B: "Earthquakes are the only real danger", C: "Disasters never kill people", D: "Natural disasters can be extremely deadly, but warnings save lives" } }
+        ];
+
+        // Explanations matched precisely
+        const explanations = {
+            1: "B says 'That's a great idea.' representing approval.",
+            2: "B explicitly states 'small ones almost every week.' matches 'Almost every week' (D).",
+            3: "'Of course — here you go' represents lending behavior (B).",
+            4: "B says 'Luckily, no' because everyone was evacuated in time (C).",
+            5: "B agrees that books are better for retention: 'So do I — research shows we remember more' (D).",
+            6: "B says 'It depends — it helps if we use it wisely.' indicating conditional utility (B).",
+            7: "B plans first to 'gather my family' before heading anywhere else (A).",
+            8: "B uses future passive 'it'll be rebuilt next month' (B).",
+            9: "Past perfect 'had finished' is required for the action completed before another past action (C).",
+            10: "First conditional 'If + present simple' -> 'If it rains...' (D).",
+            11: "Relative clause modifying non-human noun 'earthquake' uses 'which' (D).",
+            12: "Plural passive in present perfect uses 'have been taken' (A).",
+            13: "Superlative form 'the most difficult' (C).",
+            14: "Reported speech shifts back from present simple to past simple: 'came' (A).",
+            15: "Subjunctive with 'I'd rather you...' needs past simple 'didn't speak' (B).",
+            16: "Present progressive passive: 'is being repaired' right now (A).",
+            17: "Prepositional collocation 'good at' + gerund 'drawing' -> 'at drawing' (D).",
+            18: "Future passive: 'will be built' next year (C).",
+            19: "Passive verb participle structure: 'are born' (A).",
+            20: "Present perfect 'have' + past participle 'grouped' (C).",
+            21: "Comparative adjective 'harder' showing progressive differentiation (A).",
+            22: "Plural subject general fact: 'English, German and Hindi... belong' (B).",
+            23: "Passive form 'are derived' from ancestors (D).",
+            24: "Singular third person factual verb 'becomes' extinct (C).",
+            25: "Infinitive of purpose: 'working hard to save' (D).",
+            26: "Modal helper 'may' takes bare infinitive 'disappear' (B).",
+            27: "Preposition 'at' requires the gerund 'drawing' instead of 'draw' (B).",
+            28: "Subject-verb agreement error: 'The houses' (plural) requires 'were damaged' (A).",
+            29: "Adverbial relative clause referring to location needs 'where' instead of 'which' (A).",
+            30: "Stative verb 'hate' should not be used in present continuous -> 'he hates it' (D).",
+            31: "'Enjoy' is always followed by gerund -> 'enjoy waking up' instead of 'to wake up' (C).",
+            32: "Relative pronoun for people ('victims') must be 'who', not 'which' (A).",
+            33: "Continuous auxiliary 'is constantly' + active present participle 'predicting' (B).",
+            34: "Singular 'the brain' takes singular present 'tells' (C).",
+            35: "Stative linking verb 'looks' takes descriptive adjective 'separate' (B).",
+            36: "Noun phrase meaning total entity: 'a larger whole' (A).",
+            37: "Modal auxiliary passive 'cannot be created' (A).",
+            38: "Copula verb 'is' requires predicative adjective 'difficult' (B).",
+            39: "Infinitive structure: 'invites us to question' (C).",
+            40: "Noun indicating mystery/unknown: 'the greatest mystery of all' (D).",
+            41: "Direct textual evidence: 'We survived because we were warned early' (C).",
+            42: "Direct textual evidence: 'evacuated by boat' (C).",
+            43: "Direct textual evidence: 'shelter set up in a school' (A).",
+            44: "Direct textual evidence: 'everything was damaged ... walls covered in mud' (A).",
+            45: "Central analytical moral theme: early tracking/warning saves lives (C).",
+            46: "Table & text evidence: Yellow River Flood killed up to 4 million (D).",
+            47: "Direct textual evidence: 'triggered by a magnitude-9.1 earthquake' (D).",
+            48: "Direct textual evidence: 'scientists warned the government early...' (C).",
+            49: "Grammatical syntax structure: 'were evacuated' uses 'be + past participle' passive voice (C).",
+            50: "Overall thesis: Disasters are incredibly destructive, but alerts safeguard humans (D)."
+        };
+
+        // Student's dynamic progress trackers
+        let studentAnswers = {};
+        let activeTab = 1;
+
+        // Initialize and build exam interface
+        window.onload = function() {
+            renderExamContent();
+            renderBubbleSheet();
+            switchTab(1);
+        };
+
+        // Render exam sections beautifully
+        function renderExamContent() {
+            questionsDB.forEach(q => {
+                const container = document.getElementById(`q-container-sec-${q.sec}`);
+                if (!container) return;
+
+                const qCard = document.createElement("div");
+                qCard.className = "p-5 rounded-xl border border-slate-200 bg-white shadow-sm hover:border-slate-300 transition-all duration-200 relative";
+                qCard.id = `question-card-${q.id}`;
+
+                let optionsHTML = "";
+                for (let opt in q.choices) {
+                    optionsHTML += `
+                        <label class="flex items-start gap-3 p-3 rounded-lg border border-slate-100 hover:bg-slate-50 cursor-pointer transition text-sm">
+                            <input type="radio" name="q-${q.id}" value="${opt}" onclick="selectOption(${q.id}, '${opt}')" class="mt-0.5 text-red-800 focus:ring-red-500 border-slate-300 w-4 h-4">
+                            <span class="font-bold text-slate-900">${opt}.</span>
+                            <span class="text-slate-700">${q.choices[opt]}</span>
+                        </label>
+                    `;
+                }
+
+                qCard.innerHTML = `
+                    <div class="absolute -left-3 top-4 w-7 h-7 bg-slate-900 text-white rounded-full flex items-center justify-center text-xs font-bold font-serif shadow">
+                        ${q.id}
+                    </div>
+                    <div class="pl-4">
+                        <p class="text-slate-800 font-serif leading-relaxed mb-4 text-base">${q.text}</p>
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-3">
+                            ${optionsHTML}
+                        </div>
+                    </div>
+                `;
+                container.appendChild(qCard);
+            });
+        }
+
+        // Render OMR style dynamic side Answer sheet
+        function renderBubbleSheet() {
+            const container = document.getElementById("bubble-sheet-container");
+            container.innerHTML = "";
+
+            questionsDB.forEach(q => {
+                const wrapper = document.createElement("div");
+                wrapper.className = "flex items-center justify-between p-2 rounded-lg hover:bg-slate-50 border-b border-slate-100";
+                wrapper.id = `bubble-row-${q.id}`;
+
+                let bubbles = "";
+                ["A", "B", "C", "D"].forEach(opt => {
+                    bubbles += `
+                        <button id="bubble-${q.id}-${opt}" onclick="selectOption(${q.id}, '${opt}')" 
+                                class="w-8 h-8 rounded-full border-2 border-slate-300 font-bold text-xs flex items-center justify-center transition-all duration-150 hover:border-slate-900 text-slate-600 hover:bg-slate-100">
+                            ${opt}
+                        </button>
+                    `;
+                });
+
+                wrapper.innerHTML = `
+                    <span class="font-serif font-bold text-slate-800 text-sm">Q${q.id}</span>
+                    <div class="flex gap-1.5">
+                        ${bubbles}
+                    </div>
+                `;
+                container.appendChild(wrapper);
+            });
+        }
+
+        // Action when student clicks/selects an option
+        function selectOption(qId, choice) {
+            studentAnswers[qId] = choice;
+
+            // Update paper layout radios
+            const radios = document.getElementsByName(`q-${qId}`);
+            radios.forEach(radio => {
+                if (radio.value === choice) {
+                    radio.checked = true;
+                    // Add highlighted visual boundary
+                    radio.closest('label').classList.add('bg-slate-100', 'border-slate-300');
+                } else {
+                    radio.closest('label').classList.remove('bg-slate-100', 'border-slate-300');
+                }
+            });
+
+            // Update bubble row selections
+            ["A", "B", "C", "D"].forEach(opt => {
+                const bubble = document.getElementById(`bubble-${qId}-${opt}`);
+                if (opt === choice) {
+                    bubble.className = "w-8 h-8 rounded-full border-2 border-slate-900 bg-slate-900 text-white font-bold text-xs flex items-center justify-center shadow-sm";
+                } else {
+                    bubble.className = "w-8 h-8 rounded-full border-2 border-slate-300 font-bold text-xs flex items-center justify-center hover:border-slate-900 text-slate-600 hover:bg-slate-100";
+                }
+            });
+
+            updateProgress();
+        }
+
+        // Live calculation of progress bar
+        function updateProgress() {
+            const answeredCount = Object.keys(studentAnswers).length;
+            document.getElementById("answered-badge").innerText = `${answeredCount} / 50`;
+            const percentage = (answeredCount / 50) * 100;
+            document.getElementById("progressBar").style.width = `${percentage}%`;
+        }
+
+        // Quick simulation of realistic attempt for Putter (Approx 84% - B1/B2 standard student)
+        function simulateAttempt() {
+            questionsDB.forEach(q => {
+                // Simulate correct logic except for a few random challenging ones to reflect human assessment
+                const isCorrect = Math.random() < 0.85; 
+                let choice = correctAnswers[q.id];
+                if (!isCorrect) {
+                    const alternatives = ["A", "B", "C", "D"].filter(item => item !== correctAnswers[q.id]);
+                    choice = alternatives[Math.floor(Math.random() * alternatives.length)];
+                }
+                selectOption(q.id, choice);
+            });
+        }
+
+        // Reset exam
+        function resetAnswers() {
+            studentAnswers = {};
+            questionsDB.forEach(q => {
+                const radios = document.getElementsByName(`q-${q.id}`);
+                radios.forEach(radio => {
+                    radio.checked = false;
+                    radio.closest('label').classList.remove('bg-slate-100', 'border-slate-300');
+                });
+                ["A", "B", "C", "D"].forEach(opt => {
+                    const bubble = document.getElementById(`bubble-${q.id}-${opt}`);
+                    bubble.className = "w-8 h-8 rounded-full border-2 border-slate-300 font-bold text-xs flex items-center justify-center hover:border-slate-900 text-slate-600 hover:bg-slate-100";
+                });
+            });
+            updateProgress();
+            document.getElementById("grading-modal").classList.add("hidden");
+        }
+
+        // Tab routing between exam portions
+        function switchTab(sectionIndex) {
+            activeTab = sectionIndex;
+            // Toggle active styles
+            document.querySelectorAll(".tab-btn").forEach((btn, idx) => {
+                if (idx + 1 === sectionIndex) {
+                    btn.classList.add("bg-white", "shadow-sm", "text-slate-950", "border-t-2", "border-slate-800");
+                } else {
+                    btn.classList.remove("bg-white", "shadow-sm", "text-slate-950", "border-t-2", "border-slate-800");
+                }
+            });
+
+            document.querySelectorAll(".tab-view").forEach((view, idx) => {
+                if (idx + 1 === sectionIndex) {
+                    view.classList.remove("hidden");
+                } else {
+                    view.classList.add("hidden");
+                }
+            });
+
+            // Manage navigation footer visibility
+            document.getElementById("prev-tab-btn").disabled = (sectionIndex === 1);
+            if (sectionIndex === 6) {
+                document.getElementById("next-tab-btn").innerHTML = 'Finish Section <i class="fa-solid fa-flag-checkered ml-1"></i>';
+            } else {
+                document.getElementById("next-tab-btn").innerHTML = 'Continue <i class="fa-solid fa-arrow-right ml-1"></i>';
+            }
+        }
+
+        function nextTab() {
+            if (activeTab < 6) {
+                switchTab(activeTab + 1);
+            } else {
+                submitExam();
+            }
+        }
+
+        function prevTab() {
+            if (activeTab > 1) {
+                switchTab(activeTab - 1);
+            }
+        }
+
+        // Submit and analyze grading matrix
+        let sectionProficiencies = {};
+        let finalScore = 0;
+
+        function submitExam() {
+            finalScore = 0;
+            const unanswered = [];
+            
+            // Check missing answers
+            questionsDB.forEach(q => {
+                if (!studentAnswers[q.id]) {
+                    unanswered.push(q.id);
+                }
+            });
+
+            if (unanswered.length > 0) {
+                // Flash alert styling via interactive popup instead of system alert
+                const confirmSubmit = confirm(`You have ${unanswered.length} unanswered question(s). Do you still wish to submit?`);
+                if (!confirmSubmit) return;
+            }
+
+            // Calculations
+            const sectionsCount = {
+                1: { correct: 0, total: 8 },
+                2: { correct: 0, total: 10 },
+                3: { correct: 0, total: 8 },
+                4: { correct: 0, total: 6 },
+                5: { correct: 0, total: 8 },
+                6: { correct: 0, total: 10 }
+            };
+
+            questionsDB.forEach(q => {
+                if (studentAnswers[q.id] === correctAnswers[q.id]) {
+                    finalScore++;
+                    sectionsCount[q.sec].correct++;
+                }
+            });
+
+            // Store proficiency outcomes
+            for (let sec in sectionsCount) {
+                sectionProficiencies[sec] = (sectionsCount[sec].correct / sectionsCount[sec].total) * 100;
+            }
+
+            // Set UI values
+            document.getElementById("user-score").innerText = finalScore;
+            const percent = Math.round((finalScore / 50) * 100);
+            document.getElementById("score-percentage").innerText = `${percent}% Match Accuracy`;
+
+            renderGradingSectionBreakdown(sectionsCount);
+            renderDiagnosticNarrative();
+            renderExplanationList();
+
+            // Reveal assessment reporting modal
+            const modal = document.getElementById("grading-modal");
+            modal.classList.remove("hidden");
+            modal.scrollIntoView({ behavior: 'smooth' });
+        }
+
+        // Build elegant visual list of sections
+        function renderGradingSectionBreakdown(sectionsCount) {
+            const container = document.getElementById("section-breakdown-container");
+            container.innerHTML = "";
+
+            const sectionTitles = {
+                1: "Conversational English (PET Standard)",
+                2: "Syntactic/Grammar Proficiency",
+                3: "Lexical Collocations (Use of English)",
+                4: "Syntactic Error Detection",
+                5: "TED-Ed Cognitive Cloze",
+                6: "Textual & Analytical Reading Comprehension"
+            };
+
+            const colors = {
+                1: "red", 2: "blue", 3: "amber", 4: "emerald", 5: "purple", 6: "pink"
+            };
+
+            for (let sec in sectionsCount) {
+                const sc = sectionsCount[sec];
+                const pct = Math.round((sc.correct / sc.total) * 100);
+                const col = colors[sec];
+
+                const card = document.createElement("div");
+                card.className = "bg-slate-50 border border-slate-200 p-4 rounded-xl flex items-center justify-between";
+                card.innerHTML = `
+                    <div>
+                        <span class="block text-xs font-bold text-slate-400">Section ${sec}</span>
+                        <h5 class="font-bold text-slate-800 text-sm">${sectionTitles[sec]}</h5>
+                        <span class="text-xs text-slate-500">${sc.correct} / ${sc.total} Correct</span>
+                    </div>
+                    <div class="text-right">
+                        <span class="inline-block px-3 py-1 rounded-full text-xs font-black bg-${col}-100 text-${col}-900">${pct}%</span>
+                        <div class="w-24 bg-slate-200 h-1.5 rounded-full overflow-hidden mt-1.5">
+                            <div class="bg-slate-700 h-full" style="width: ${pct}%"></div>
+                        </div>
+                    </div>
+                `;
+                container.appendChild(card);
+            }
+        }
+
+        // Render AI-driven Personalized feedback loops for Putter
+        function renderDiagnosticNarrative() {
+            const strengths = [];
+            const weaknesses = [];
+            const improvements = [];
+
+            const details = {
+                1: {
+                    name: "Conversational (S1)",
+                    good: "Demonstrates an advanced capability in mapping communicative intents, natural registers, and pragmatic responses in common English dialogues.",
+                    improve: "Focus on conversational markers, registers variation (formal vs informal), and multi-turn situational dynamics."
+                },
+                2: {
+                    name: "Grammar (S2)",
+                    good: "Highly competent with complex syntactic dependencies, particularly past perfect structures, passive transformations, and conditionals.",
+                    improve: "Enhance mastery over relative pronouns, subjective moods ('rather you didn't'), and prepositions followed by gerund instances."
+                },
+                3: {
+                    name: "Use of English (S3)",
+                    good: "Strong performance in detecting language ancestry paradigms and understanding general word groupings/collocations.",
+                    improve: "Spend time studying lexical derivations, specifically suffixes/prefixes forming comparative forms, and verbs using bare infinitives."
+                },
+                4: {
+                    name: "Error ID (S4)",
+                    good: "Excellent diagnostic eye in recognizing faulty subject-verb mappings and stative vs active verb construction limitations.",
+                    improve: "Sharpen skills in error detection strategies by reading sentences systematically to verify prepositions, relative pronouns, and tense backshifts."
+                },
+                5: {
+                    name: "Cloze Test (S5)",
+                    good: "Capable text processing skills. Excels in reconstructing structured concepts related to cognitive logic and abstract summaries.",
+                    improve: "Focus on academic vocabulary items, gerund vs infinitive triggers after continuous state modifiers, and abstract noun/adjective collocations."
+                },
+                6: {
+                    name: "Reading Comprehension (S6)",
+                    good: "Superb skills in literal interpretation, detail mining, comparative data scanning, and passive syntax extraction from passages.",
+                    improve: "Further develop structural scanning habits and practice synthesizing complex, comparative datasets under tight timed constraints."
+                }
+            };
+
+            for (let sec in sectionProficiencies) {
+                const pct = sectionProficiencies[sec];
+                if (pct >= 80) {
+                    strengths.push(`<li><i class="fa-solid fa-circle-check text-emerald-600 mr-1.5"></i> <strong>${details[sec].name}</strong>: ${details[sec].good}</li>`);
+                } else {
+                    weaknesses.push(`<li><i class="fa-solid fa-triangle-exclamation text-rose-500 mr-1.5"></i> <strong>${details[sec].name}</strong>: Low accuracy indicates structural vulnerability.</li>`);
+                    improvements.push(`<li><i class="fa-solid fa-circle-arrow-up text-amber-500 mr-1.5"></i> <strong>${details[sec].name} Guidance</strong>: ${details[sec].improve}</li>`);
+                }
+            }
+
+            // Fallback content in case Putter aces everything or fails everything
+            if (strengths.length === 0) {
+                strengths.push("<li><i class=\"fa-solid fa-circle-check text-emerald-600 mr-1\"></i> Overall consistent performance, continue practicing to hit the target 80% mark.</li>");
+            }
+            if (weaknesses.length === 0) {
+                weaknesses.push("<li><i class=\"fa-solid fa-shield-halved text-emerald-600 mr-1\"></i> Zero severe structural vulnerabilities detected. Outstanding achievement!</li>");
+                improvements.push("<li><i class=\"fa-solid fa-circle-arrow-up text-emerald-600 mr-1\"></i> No urgent remedial actions. Challenge yourself with authentic Cambridge C1 Advanced papers.</li>");
+            }
+
+            document.getElementById("strengths-list").innerHTML = strengths.join("");
+            document.getElementById("weaknesses-list").innerHTML = weaknesses.join("");
+            document.getElementById("improvements-list").innerHTML = improvements.join("");
+        }
+
+        // Render explanation collapsible items
+        function renderExplanationList() {
+            const container = document.getElementById("explanation-list");
+            container.innerHTML = "";
+
+            questionsDB.forEach(q => {
+                const userAns = studentAnswers[q.id] || "No Attempt";
+                const corrAns = correctAnswers[q.id];
+                const isCorrect = (userAns === corrAns);
+
+                const item = document.createElement("div");
+                item.className = "p-4 hover:bg-slate-50 transition-all";
+                item.innerHTML = `
+                    <div class="flex justify-between items-start gap-4">
+                        <div class="font-serif">
+                            <span class="inline-block px-2 py-0.5 rounded text-xs font-bold font-sans bg-slate-100 text-slate-800 mr-2">Q${q.id}</span>
+                            <span class="text-sm font-semibold">${q.text.substring(0, 100)}...</span>
+                        </div>
+                        <div class="flex items-center gap-2">
+                            <span class="text-xs">Your answer: <strong class="${isCorrect ? 'text-emerald-700' : 'text-rose-700'}">${userAns}</strong></span>
+                            <span class="text-xs bg-emerald-100 text-emerald-950 px-2 py-0.5 rounded font-black">Key: ${corrAns}</span>
+                        </div>
+                    </div>
+                    <div class="mt-2 text-xs text-slate-500 font-serif italic pl-10 border-l-2 border-slate-200">
+                        <strong>Reason:</strong> ${explanations[q.id]}
+                    </div>
+                `;
+                container.appendChild(item);
+            });
+        }
+
+        // EXPORT FORMATTED WORD DOCUMENT REPORT USING BLOB EXPORT METHOD
+        function downloadWordReport() {
+            const date = new Date().toLocaleDateString('en-US', { year: 'numeric', month: 'long', day: 'numeric' });
+            
+            // Build raw, perfectly structured XML/HTML that MS Word reads and renders precisely as rich tables and headers
+            let reportHTML = `
+                <html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+                <head>
+                    <title>SATIT-NU Diagnostic Grading Report</title>
+                    <style>
+                        body {
+                            font-family: 'Times New Roman', Times, serif;
+                            line-height: 1.5;
+                            color: #1e293b;
+                        }
+                        .header-table {
+                            width: 100%;
+                            border-collapse: collapse;
+                            margin-bottom: 24px;
+                        }
+                        .header-cell {
+                            background-color: #800000;
+                            color: #ffffff;
+                            padding: 20px;
+                            text-align: center;
+                        }
+                        .school-title {
+                            font-size: 20pt;
+                            font-weight: bold;
+                            text-transform: uppercase;
+                        }
+                        .report-title {
+                            font-size: 16pt;
+                            font-style: italic;
+                            margin-top: 5px;
+                        }
+                        .candidate-card {
+                            border: 1px solid #cbd5e1;
+                            background-color: #f8fafc;
+                            width: 100%;
+                            margin-bottom: 24px;
+                            border-collapse: collapse;
+                        }
+                        .candidate-card td {
+                            padding: 10px;
+                            border: 1px solid #e2e8f0;
+                            font-size: 11pt;
+                        }
+                        .section-title {
+                            font-size: 14pt;
+                            font-weight: bold;
+                            color: #800000;
+                            border-bottom: 2px solid #800000;
+                            margin-top: 30px;
+                            padding-bottom: 4px;
+                        }
+                        .data-table {
+                            width: 100%;
+                            border-collapse: collapse;
+                            margin-top: 12px;
+                        }
+                        .data-table th {
+                            background-color: #1e293b;
+                            color: #ffffff;
+                            padding: 8px;
+                            font-weight: bold;
+                            font-size: 10pt;
+                            text-align: left;
+                            border: 1px solid #cbd5e1;
+                        }
+                        .data-table td {
+                            padding: 8px;
+                            border: 1px solid #cbd5e1;
+                            font-size: 10pt;
+                        }
+                        .bullet-list {
+                            margin-left: 20px;
+                            margin-top: 8px;
+                        }
+                        .bullet-item {
+                            margin-bottom: 8px;
+                            font-size: 11pt;
+                        }
+                        .strength { color: #166534; }
+                        .weakness { color: #991b1b; }
+                        .footer {
+                            margin-top: 40px;
+                            font-size: 9pt;
+                            text-align: center;
+                            color: #64748b;
+                            border-top: 1px solid #e2e8f0;
+                            padding-top: 12px;
+                        }
+                    </style>
+                </head>
+                <body>
+                    
+                    <table class="header-table">
+                        <tr>
+                            <td class="header-cell">
+                                <div class="school-title">Satit-NU School, Phitsanulok</div>
+                                <div class="report-title">Official Student Diagnostics & Grading Report</div>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <table class="candidate-card">
+                        <tr>
+                            <td><strong>Candidate Student:</strong> Putter (Mathayom 4)</td>
+                            <td><strong>Assessment Metric:</strong> B1-B2 Blended Midterm</td>
+                        </tr>
+                        <tr>
+                            <td><strong>Exam Date Evaluated:</strong> ${date}</td>
+                            <td><strong>Raw Evaluated Mark:</strong> ${finalScore} / 50 (${Math.round((finalScore/50)*100)}% Accuracy)</td>
+                        </tr>
+                    </table>
+
+                    <div class="section-title">Sectional Performance Matrix</div>
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>Section ID</th>
+                                <th>Evaluated Domain Name</th>
+                                <th>Assessed Subtopics</th>
+                                <th>Correct Items</th>
+                                <th>Achieved Accuracy</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <td>Section 1</td>
+                                <td>Short Conversations</td>
+                                <td>Pragmatics, Registers & Intents</td>
+                                <td>${getSecScore(1)} / 8</td>
+                                <td>${Math.round(sectionProficiencies[1])}%</td>
+                            </tr>
+                            <tr>
+                                <td>Section 2</td>
+                                <td>Grammar Proficiency</td>
+                                <td>Conditionals, Passive, Perfect Aspect</td>
+                                <td>${getSecScore(2)} / 10</td>
+                                <td>${Math.round(sectionProficiencies[2])}%</td>
+                            </tr>
+                            <tr>
+                                <td>Section 3</td>
+                                <td>Use of English</td>
+                                <td>Derived Suffixes, Linguistic Heritage</td>
+                                <td>${getSecScore(3)} / 8</td>
+                                <td>${Math.round(sectionProficiencies[3])}%</td>
+                            </tr>
+                            <tr>
+                                <td>Section 4</td>
+                                <td>Error Identification</td>
+                                <td>Subject-Verb, Relative Pronouns, Gerunds</td>
+                                <td>${getSecScore(4)} / 6</td>
+                                <td>${Math.round(sectionProficiencies[4])}%</td>
+                            </tr>
+                            <tr>
+                                <td>Section 5</td>
+                                <td>Cloze Test</td>
+                                <td>Brain, Wave Analogy, Consciousness Summary</td>
+                                <td>${getSecScore(5)} / 8</td>
+                                <td>${Math.round(sectionProficiencies[5])}%</td>
+                            </tr>
+                            <tr>
+                                <td>Section 6</td>
+                                <td>Passage Reading</td>
+                                <td>Floods, Natural Disasters, Scientific Alerts</td>
+                                <td>${getSecScore(6)} / 10</td>
+                                <td>${Math.round(sectionProficiencies[6])}%</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <div class="section-title">Diagnostic Learner Feedback Loop</div>
+                    
+                    <p><strong>Primary Strengths:</strong></p>
+                    <ul class="bullet-list">
+                        ${getReportNarratives('strengths')}
+                    </ul>
+
+                    <p><strong>Identified Cognitive Vulnerabilities & Weaknesses:</strong></p>
+                    <ul class="bullet-list">
+                        ${getReportNarratives('weaknesses')}
+                    </ul>
+
+                    <p><strong>Tailored Midterm Study Goals & Milestones:</strong></p>
+                    <ul class="bullet-list">
+                        ${getReportNarratives('improvements')}
+                    </ul>
+
+                    <div class="section-title">Educational Supervisor Endorsement</div>
+                    <p style="margin-top: 15px;">Evaluated dynamically via academic script models at Satit-NU Phitsanulok English Programme. Use this diagnostic paper map to refine target skill execution prior to the formal school examinations.</p>
+
+                    <table style="width:100%; margin-top:30px;">
+                        <tr>
+                            <td style="width:50%; text-align:left;">
+                                ___________________________________<br>
+                                <strong>Lead English Instructor Signature</strong>
+                            </td>
+                            <td style="width:50%; text-align:right;">
+                                ___________________________________<br>
+                                <strong>Principal, Satit-NU School</strong>
+                            </td>
+                        </tr>
+                    </table>
+
+                    <div class="footer">
+                        Satit-NU School Phitsanulok, English Programme Midterm Diagnostics. Auto-Generated Document.
+                    </div>
+                </body>
+                </html>
+            `;
+
+            // Convert to download blob
+            const converted = htmlToDocConverter(reportHTML);
+            const blob = new Blob(['\ufeff' + converted], {
+                type: 'application/msword'
+            });
+
+            // Trigger safe client-side transfer
+            const url = URL.createObjectURL(blob);
+            const a = document.createElement('a');
+            a.href = url;
+            a.download = `Putter_Grading_Report_SATIT_NU.doc`;
+            document.body.appendChild(a);
+            a.click();
+            document.body.removeChild(a);
+            URL.revokeObjectURL(url);
+        }
+
+        // Custom helpers to generate formatted doc lists
+        function getSecScore(sec) {
+            let correct = 0;
+            questionsDB.forEach(q => {
+                if (q.sec === sec && studentAnswers[q.id] === correctAnswers[q.id]) {
+                    correct++;
+                }
+            });
+            return correct;
+        }
+
+        function getReportNarratives(type) {
+            const tempDiv = document.getElementById(`${type}-list`);
+            if (!tempDiv || tempDiv.children.length === 0) return "<li class='bullet-item'>Excellent baseline score registered. Ready for evaluation.</li>";
+            
+            let listItems = "";
+            Array.from(tempDiv.children).forEach(child => {
+                listItems += `<li class="bullet-item">${child.innerText}</li>`;
+            });
+            return listItems;
+        }
+
+        // Raw HTML format preservation to keep Styles inside exported MS Word doc file.
+        function htmlToDocConverter(htmlContent) {
+            return `
+                <html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word" xmlns="http://www.w3.org/TR/REC-html40">
+                ${htmlContent}
+                </html>
+            `;
+        }
+    </script>
+</body>
+</html>
